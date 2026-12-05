@@ -60,48 +60,6 @@ Black Coffee, Milk = P140.00
 Black Coffee, Milk, Caramel Syrup = P170.00
 Black Coffee, Milk, Caramel Syrup, Sugar, Whipped Cream = P235.00
 ```
-
-## How to Run
-
-**Prerequisites:**
-- Java Development Kit (JDK) installed.
-- A Java IDE such as IntelliJ IDEA, Eclipse, or Visual Studio Code, or a terminal.
-
-**Using the terminal:**
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/eoh-navi/SW_DecoratorPattern.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd SW_DecoratorPattern
-```
-
-3. Compile the Java files:
-
-```bash
-javac *.java
-```
-
-4. Run the application:
-
-```bash
-java BrewtifulCoffeeShop
-```
-
-## Key Concepts Demonstrated
-
-- Interfaces and abstraction
-- Inheritance
-- Method overriding
-- Object composition
-- Structural Design Patterns
-- Dynamic addition of responsibilities using decorators
-
 ## Purpose
 
 This project was created as a practical demonstration of the Decorator Design Pattern using Java. It illustrates how additional features can be added to an existing object without modifying its original implementation.
