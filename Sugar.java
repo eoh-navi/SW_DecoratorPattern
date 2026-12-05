@@ -10,6 +10,6 @@ class Sugar extends CoffeeDecorator {
 
     @Override
     public double getCost() {
-        return getWrappedCoffee().getCost() + 10.00;
+        return getWrappedCoffee().getCost() + 15.00;
     }
 }

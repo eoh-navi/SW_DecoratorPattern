@@ -10,6 +10,6 @@ class Milk extends CoffeeDecorator {
 
     @Override
     public double getCost() {
-        return getWrappedCoffee().getCost() + 25.00;
+        return getWrappedCoffee().getCost() + 40.00;
     }
 }

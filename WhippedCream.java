@@ -10,6 +10,6 @@ class WhippedCream extends CoffeeDecorator {
 
     @Override
     public double getCost() {
-        return getWrappedCoffee().getCost() + 35.00;
+        return getWrappedCoffee().getCost() + 50.00;
     }
 }
